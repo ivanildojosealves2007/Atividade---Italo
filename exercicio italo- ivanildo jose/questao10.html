@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>Questão 10</title></head>
+<body>
+<h2>Questão 10: Consumo</h2>
+Dinheiro: <input type="number" id="dinheiro"><br>
+<button id="btn10">Calcular</button>
+<p id="resultado"></p>
+<script>
+document.getElementById("btn10").addEventListener("click", () => {
+  let d = Number(document.getElementById("dinheiro").value);
+  let litros = d / 5;
+  let km = litros * 20;
+  document.getElementById("resultado").innerText = `Pode comprar ${litros.toFixed(2)} L e andar ${km.toFixed(2)} km.`;
+});
+</script>
+</body>
+</html>

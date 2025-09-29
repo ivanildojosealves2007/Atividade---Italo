@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>Questão 2</title></head>
+<body>
+<h2>Questão 2: Área do Triângulo</h2>
+Base: <input type="number" id="base"><br>
+Altura: <input type="number" id="altura"><br>
+<button id="btn2">Calcular Área</button>
+<p id="resultado"></p>
+<script>
+document.getElementById("btn2").addEventListener("click", () => {
+  let b = Number(document.getElementById("base").value);
+  let h = Number(document.getElementById("altura").value);
+  document.getElementById("resultado").innerText = "Área: " + (b*h/2);
+});
+</script>
+</body>
+</html>

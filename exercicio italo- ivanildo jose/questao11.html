@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>Questão 11</title></head>
+<body>
+<h2>Questão 11: Converter minutos</h2>
+Minutos: <input type="number" id="minutos"><br>
+<button id="btn11">Converter</button>
+<p id="resultado"></p>
+<script>
+document.getElementById("btn11").addEventListener("click", () => {
+  let m = Number(document.getElementById("minutos").value);
+  let h = m / 60;
+  let d = h / 24;
+  document.getElementById("resultado").innerText = `${m} min = ${h.toFixed(2)} horas = ${d.toFixed(3)} dias`;
+});
+</script>
+</body>
+</html>

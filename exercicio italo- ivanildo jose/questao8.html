@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>Questão 8</title></head>
+<body>
+<h2>Questão 8: Nome do mês</h2>
+Número (1 a 12): <input type="number" id="numero"><br>
+<button id="btn8">Ver</button>
+<p id="resultado"></p>
+<script>
+document.getElementById("btn8").addEventListener("click", () => {
+  const meses = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+  let n = Number(document.getElementById("numero").value);
+  document.getElementById("resultado").innerText = meses[n-1] || "Número inválido!";
+});
+</script>
+</body>
+</html>

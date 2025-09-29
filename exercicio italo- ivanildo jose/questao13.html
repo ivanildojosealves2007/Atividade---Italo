@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>Questão 13</title></head>
+<body>
+<h2>Questão 13: Empréstimo</h2>
+Salário: <input type="number" id="salario"><br>
+Prestação: <input type="number" id="prestacao"><br>
+<button id="btn13">Verificar</button>
+<p id="resultado"></p>
+<script>
+document.getElementById("btn13").addEventListener("click", () => {
+  let s = Number(document.getElementById("salario").value);
+  let p = Number(document.getElementById("prestacao").value);
+  document.getElementById("resultado").innerText = p > s*0.2 ? "Empréstimo não pode ser concedido" : "Empréstimo pode ser concedido";
+});
+</script>
+</body>
+</html>

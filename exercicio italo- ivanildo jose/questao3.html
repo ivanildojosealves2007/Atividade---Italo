@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>Questão 3</title></head>
+<body>
+<h2>Questão 3: Número Par?</h2>
+Número: <input type="number" id="numero"><br>
+<button id="btn3">Verificar</button>
+<p id="resultado"></p>
+<script>
+document.getElementById("btn3").addEventListener("click", () => {
+  let n = Number(document.getElementById("numero").value);
+  document.getElementById("resultado").innerText = (n % 2 === 0);
+});
+</script>
+</body>
+</html>

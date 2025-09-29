@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>Questão 14</title></head>
+<body>
+<h2>Questão 14: Desconto INSS</h2>
+Salário: <input type="number" id="salario"><br>
+<button id="btn14">Calcular</button>
+<p id="resultado"></p>
+<script>
+document.getElementById("btn14").addEventListener("click", () => {
+  let s = Number(document.getElementById("salario").value);
+  let desc = s * 0.11;
+  if (desc > 334.29) desc = 334.29;
+  document.getElementById("resultado").innerText = "Desconto: R$" + desc.toFixed(2);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>Questão 6</title></head>
+<body>
+<h2>Questão 6: Montante</h2>
+Capital: <input type="number" id="capital"><br>
+Taxa (%): <input type="number" id="taxa"><br>
+Meses: <input type="number" id="tempo"><br>
+<button id="btn6">Calcular</button>
+<p id="resultado"></p>
+<script>
+document.getElementById("btn6").addEventListener("click", () => {
+  let c = Number(document.getElementById("capital").value);
+  let i = Number(document.getElementById("taxa").value)/100;
+  let t = Number(document.getElementById("tempo").value);
+  let montante = c * Math.pow((1+i), t);
+  document.getElementById("resultado").innerText = "Montante: R$ " + montante.toFixed(2);
+});
+</script>
+</body>
+</html>

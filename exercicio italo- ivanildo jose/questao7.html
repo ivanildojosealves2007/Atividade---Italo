@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>Questão 7</title></head>
+<body>
+<h2>Questão 7: Divisível por 3?</h2>
+Número: <input type="number" id="numero"><br>
+<button id="btn7">Verificar</button>
+<p id="resultado"></p>
+<script>
+document.getElementById("btn7").addEventListener("click", () => {
+  let n = Number(document.getElementById("numero").value);
+  document.getElementById("resultado").innerText = (n % 3 === 0);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>Questão 15</title></head>
+<body>
+<h2>Questão 15: Rendimento Depósito</h2>
+Valor: <input type="number" id="deposito"><br>
+<button id="btn15">Calcular</button>
+<p id="resultado"></p>
+<script>
+document.getElementById("btn15").addEventListener("click", () => {
+  let v = Number(document.getElementById("deposito").value);
+  let r = v * 0.007;
+  let t = v + r;
+  document.getElementById("resultado").innerText = `Rendimento: R$${r.toFixed(2)} | Total: R$${t.toFixed(2)}`;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>Questão 4</title></head>
+<body>
+<h2>Questão 4: Maior Número</h2>
+N1: <input type="number" id="n1"><br>
+N2: <input type="number" id="n2"><br>
+N3: <input type="number" id="n3"><br>
+<button id="btn4">Verificar</button>
+<p id="resultado"></p>
+<script>
+document.getElementById("btn4").addEventListener("click", () => {
+  let n1 = Number(document.getElementById("n1").value);
+  let n2 = Number(document.getElementById("n2").value);
+  let n3 = Number(document.getElementById("n3").value);
+  let maior = Math.max(n1, n2, n3);
+  document.getElementById("resultado").innerText = "O valor maior é: " + maior;
+});
+</script>
+</body>
+</html>

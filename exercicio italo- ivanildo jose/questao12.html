@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>Questão 12</title></head>
+<body>
+<h2>Questão 12: Gorjeta</h2>
+Valor: <input type="number" id="refeicao"><br>
+<button id="btn12">Calcular</button>
+<p id="resultado"></p>
+<script>
+document.getElementById("btn12").addEventListener("click", () => {
+  let v = Number(document.getElementById("refeicao").value);
+  let g = v * 0.10;
+  let t = v + g;
+  document.getElementById("resultado").innerText = `Gorjeta: R$${g.toFixed(2)} | Total: R$${t.toFixed(2)}`;
+});
+</script>
+</body>
+</html>
